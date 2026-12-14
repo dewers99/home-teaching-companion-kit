@@ -1,6 +1,6 @@
 # intake-and-family-profile skill
 
-**Version:** 1.0.3
+**Version:** 1.1.0
 **Description:** The first conversation with a homeschooling parent: builds the family profile the companion teaches to, and updates it when the family's situation changes.
 
 ## When to use
