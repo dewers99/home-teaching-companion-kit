@@ -1,6 +1,6 @@
 # progress-tracking skill
 
-**Version:** 1.1.0
+**Version:** 1.1.1
 **Description:** The kit's simple learning log: brief per-child entries of what was covered and how learning is going — not a gradebook, not a report card, not an assessment system.
 
 ## When to use

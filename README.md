@@ -46,4 +46,7 @@ The kit covers nine states. If your state, country, or territory isn't one of th
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Daniel Ewers.
+CC BY 4.0 — see `LICENSE`. Copyright (c) 2026 DRAYE Solutions.
+
+Official copies come from the DRAYE repositories; unofficial
+copies are not updated or supported by DRAYE Solutions.
