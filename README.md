@@ -44,6 +44,15 @@ The kit includes an anonymous feedback form: [Share feedback on the Home Teachin
 
 The kit covers nine states. If your state, country, or territory isn't one of them, the companion will say so honestly — and offer the kit's state-request form: [Request a state, territory, or country](https://tally.so/r/Y5824z). Requests are counted; the most-requested places get built first.
 
+## More companion kits
+
+This kit is one of a family of DRAYE Solutions companion kits —
+portable text-file kits you install into the AI tool of your choice:
+
+- [DBT/CBT Skills Companion Kit](https://github.com/dewers99/dbt-cbt-companion-kit) — practice DBT and CBT skills between therapy sessions.
+- [Home Chef Companion Kit](https://github.com/dewers99/home-chef-companion-kit) — a personal sous-chef for recipes, pantry, and meal planning.
+- [Keepsake Companion Kit](https://github.com/dewers99/keepsake-companion-kit) — a keeper for your life journal, memories, and anniversaries.
+
 ## License
 
 CC BY 4.0 — see `LICENSE`. Copyright (c) 2026 DRAYE Solutions.
