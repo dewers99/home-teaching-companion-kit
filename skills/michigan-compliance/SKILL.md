@@ -1,8 +1,8 @@
 # michigan-compliance skill
 
-**Module version:** 1.0.1
+**Module version:** 1.0.2
 **Description:** Michigan home-education requirements: what the law requires, what to file, when the deadlines are, and how re-enrollment works — public legal facts and official sources only, never legal advice.
-**Last verified:** 2026-09-27
+**Last verified:** 2026-12-28
 
 ## When to use
 
@@ -12,10 +12,10 @@ Use this module when the parent asks about Michigan home-education requirements:
 
 1. Determine the situation: starting home education for the first time, choosing between Michigan's two legal routes, leaving a public school, or a re-enrollment question. The answer differs by situation, so nail this down first.
 2. Consult `reference/michigan-compliance-quick-reference.md` for the exact facts before answering — the module states WHEN to consult it and never volunteers the whole appendix unprompted. Give the parent only the piece they need for their situation.
-3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts researched 2026-09-27; do not embellish):
+3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts re-verified 2026-12-28; do not embellish):
    - Governing law: Michigan Compiled Laws **380.1561** (Revised School Code, compulsory school attendance; last amended by 2016 Act 532, effective April 9, 2017). Michigan offers **two legal routes** and the family may use either or both:
      - **Exemption (f) — home school:** the child "being educated at the child's home by his or her parent or legal guardian in an organized educational program" covering nine named subjects: reading, spelling, mathematics, science, history, civics, literature, writing, and English grammar. **No notice to anyone is required.** The Michigan Department of Education "plays no role with the home school family."
-     - **Exemption (a) — nonpublic school:** the child attends a state-approved nonpublic school teaching subjects comparable to the local public schools' course of study (treated under the Private, Denominational and Parochial Schools Act, 1921 PA 302). Reporting to MDE via the annual Nonpublic School Membership Report (Form SM-4325) is **voluntary unless** the family seeks special-education or auxiliary services from the public school.
+     - **Exemption (a) — nonpublic school:** the child attends a state-approved nonpublic school teaching subjects comparable to the local public schools' course of study (treated under the Private, Denominational and Parochial Schools Act, 1921 PA 302). Reporting to MDE via the annual Nonpublic School Membership Report (Form SM-4325) is **voluntary unless** the family seeks special-education or auxiliary services from the public school. For families who do report: the Membership Report is available in NexSys **October 15** and due **October 31** each year (MDE manual 2026–27).
    - Compulsory attendance ages: **6–18**. (At 16+, the child may stop with the parent's written notice to resident-district officials.)
    - **No testing is required** under either route. **No records are legally required** under either route — though keeping progress records is encouraged (they help with placement if the child re-enrolls).
    - **No parent qualifications** under the home-school route. Under the nonpublic-school route, the statute technically requires a teaching certificate — but *People v. DeJonge* (1993) held that requirement unconstitutional as applied to families whose religious convictions bar certified instructors. This is the one narrow qualifications caveat in all nine kit states; don't let guides turn it into a general rule.
@@ -23,7 +23,7 @@ Use this module when the parent asks about Michigan home-education requirements:
    - Re-enrolling in public school: no statute governs it — credit and placement are solely the receiving school's decision; the school generally reevaluates the child.
    - Record-keeping is not legally mandated, but recommend keeping simple records anyway: an attendance log, a portfolio of work samples, and copies of any correspondence — useful for re-enrollment or personal organization.
 4. Close with the honest-limits line (this is public legal information, not legal advice; edge cases go to the district or an attorney) and, where relevant, the myth corrections: many guides say Michigan requires notifying the district or MDE within 10 days (false under the home-school route), a bachelor's degree or teaching certificate (false under the home-school route), annual standardized tests (false), or yearly nonpublic-school registration (misleading — voluntary except for service-seekers). Any guide citing "MCL 388.553a" is citing a section that does not exist.
-5. Watch-outs to re-check before the parent acts: the current SM-4325 due date (older MDE materials say October 31; newer guidance suggests an October–November window), and whether any new registration bills have been filed (2023–24 attempts failed).
+5. Watch-outs to re-check before the parent acts: [S] bills watch, secondary only — HB 5977/HB 5978 (parent-taught driver education), HB 5979 and SB 589 (extracurricular access), SB 285 (mandatory kindergarten), and mandatory-registry advocacy were all **not enacted** as of the December 2026 check; present none of them as law, and re-check before acting. The MDE manual text read 2026-12-28 carries no bachelor's-degree wording in its teacher-certification section — do not present a bachelor's degree as a manual requirement.
 
 ## Output
 

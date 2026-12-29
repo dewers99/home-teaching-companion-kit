@@ -1,9 +1,9 @@
 # Indiana home-education quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about Indiana home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about Indiana home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -23,7 +23,7 @@
 ## Notification procedure
 
 - **None required.** IDOE: "Reporting homeschool enrollment (registering a homeschool) is not required in Indiana." A voluntary IDOE online enrollment form exists (no deadline). Enrollment counts are provided only on request of the state superintendent.
-- **Leaving public school:** notify the principal **in writing**.
+- **Leaving public school:** the school must be informed, but **no method is specified in law** — writing is recommended, not mandated; elementary/middle-school students have no withdrawal form, and the school cannot require registration or proof.
 - **High-school students** moving to homeschool must complete the state board's signed **"Withdrawal to Non-Accredited Nonpublic School"** form (IC 20-33-2-28.6). **Without it, the student is treated as a dropout and the BMV revokes or refuses a learner's permit or license.** This is the one Indiana deadline that bites.
 
 ## Testing
@@ -62,4 +62,4 @@ Placement and credit are up to the receiving school: age-appropriate or level-ba
 
 ## Honest limits
 
-This appendix states public legal facts with pointers to official sources. It is **not legal advice**. Note: the exact IC 20-33-2 section text was cross-checked from secondary sources on 2026-09-27 (the legislature's site was unfetchable that day) — re-verify against iga.in.gov before publication, and check whether 2026's HB 1266 touched IC 20-33-2. For edge cases or disputes, the user should check with their school district or an attorney.
+This appendix states public legal facts with pointers to official sources. It is **not legal advice**. Note: **IC 20-33-2-21(b)** (official text read 2026-12-28) requires a nonpublic school, when a student withdraws and no school requests records within **15 school days**, to report the student's name, address, and withdrawal date to the Secretary of Education or the local superintendent. HB 1266 (P.L. 159-2026) was checked 2026-12-28 and did not touch IC 20-33-2. Other exact IC 20-33-2 section wording was cross-checked from secondary sources and IDOE's FAQ — verify against iga.in.gov before quoting it. For edge cases or disputes, the user should check with their school district or an attorney.

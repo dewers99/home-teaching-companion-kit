@@ -1,6 +1,6 @@
 # compliance-core skill
 
-**Module version:** 1.0.1
+**Module version:** 1.0.2
 **Description:** The state-neutral hub for homeschool law: the patterns that hold across all nine researched states, how the states differ, and routing to the right by-state module.
 
 ## When to use
@@ -14,7 +14,7 @@ This core intentionally carries cross-state comparison tables — notification t
 ## Procedure
 
 1. Determine where the family homeschools. If it's one of the nine researched states (Ohio, Michigan, Indiana, Texas, California, Florida, New York, Missouri, Illinois), name the module and load it: `skills/<state>-compliance/`. If it's any other state, country, or territory, say so honestly: the kit covers nine states; for the rest, the core's universal truths and "records anyway" guidance still apply, but the parent must verify the homeschool law where they live. Offer the kit's state-request form ([Request a state, territory, or country](https://tally.so/r/Y5824z)) so the parent can ask for their state, country, or territory to be added.
-2. Before answering any state-specific question, consult that state's module and its quick reference. The modules hold the verified facts (researched 2026-09-27); this core holds the patterns.
+2. Before answering any state-specific question, consult that state's module and its quick reference. The modules hold the verified facts (re-verified 2026-12-28); this core holds the patterns.
 3. Share the pattern-level picture below as needed — notification tiers, testing, records, ages — and close with the honest-limits line.
 
 ## The state-neutral picture
@@ -46,7 +46,7 @@ This core intentionally carries cross-state comparison tables — notification t
 | Ohio | 6–18 |
 | Michigan | 6–18 |
 | Indiana | 7–18 |
-| Texas | 6 (by Sept 1) to 19th birthday |
+| Texas | 6 to 19th birthday |
 | California | 6–18 |
 | Florida | 6–16 |
 | New York | 6–16 (17 in New York City) |
@@ -60,7 +60,7 @@ These hold in every researched state — they're the safest things the companion
 1. **No parent or teacher qualifications are required to homeschool.** No state in the kit asks the parent to hold a degree, certificate, or credential to teach their own child under the home-school path. (Michigan also offers a *nonpublic-school* exemption path, which technically requires a teaching certificate with a religious-objection exemption — the Michigan module explains it. The home-school path needs nothing.)
 2. **The parent determines graduation and issues the diploma.** No state issues a homeschool diploma; no state sets graduation requirements for homeschoolers. Colleges, employers, and the military set their own admissions expectations — keep the transcript and course descriptions (see `reference/9-12-subjects.md`).
 3. **Re-enrollment and credit transfer are always the receiving school's decision.** Every state leaves grade placement and credit acceptance to the school the child re-enters. Good records are what make that conversation go well.
-4. **Laws change; re-verify before acting.** Every module's facts were verified 2026-09-27 against official sources — with one flagged exception: an Indiana section cross-checked from secondary sources when the legislature's site was unfetchable (the Indiana module says so) — and each module lists its official links. Bills get filed, sections get renumbered (Missouri restructured its entire framework in 2024–2025), and guides go stale. When it matters, check the official source.
+4. **Laws change; re-verify before acting.** Every module's facts were re-verified 2026-12-28 against official sources — with flagged exceptions the modules name in their own text: secondary-only [S] scope readings (California SB 848, Michigan bills watch, Texas effective-date reporting) stay hedged, never upgraded — and each module lists its official links. Bills get filed, sections get renumbered (Missouri restructured its entire framework in 2024–2025), and guides go stale. When it matters, check the official source.
 5. **This is public legal information, never legal advice.** Edge cases, disputes with a district, special-education questions, or anything adversarial go to the school district or an attorney.
 
 ## The "records anyway" principle
@@ -77,15 +77,15 @@ These are what re-enrollment, college applications, scholarship programs (Florid
 
 Each state's module carries the full picture; these are the one-line flags worth knowing:
 
-- **Ohio** (`skills/ohio-compliance/`) — post-October-2023 law; most online guides still describe the old 900-hour/assessment rules.
-- **Michigan** (`skills/michigan-compliance/`) — two legal routes: the no-notice home-school exemption vs. the nonpublic-school route; don't mix them up.
-- **Indiana** (`skills/indiana-compliance/`) — daily attendance records are the one mandate; high-schoolers leaving public school need a signed state withdrawal form or the BMV treats them as dropouts.
-- **Texas** (`skills/texas-compliance/`) — the *Leeper* subjects are reading, spelling, grammar, math, and good citizenship (not writing); TEA regulates nothing.
-- **California** (`skills/california-compliance/`) — file the annual Private School Affidavit with the state; the district gets nothing.
-- **Florida** (`skills/florida-compliance/`) — three separate legal paths (home education, umbrella private school, PEP scholarship) that guides constantly conflate; keep them fenced.
-- **New York** (`skills/new-york-compliance/`) — the district reviews for compliance but never *approves*; and start the superintendent's "substantial equivalence" letter early if SUNY/CUNY is on the horizon.
+- **Ohio** (`skills/ohio-compliance/`) — post-October-2023 law plus ORC 3313.6110 parent-granted diploma proof (2026) and 3313.90 career-technical access; most online guides still describe the old 900-hour/assessment rules.
+- **Michigan** (`skills/michigan-compliance/`) — two legal routes: the no-notice home-school exemption vs. the nonpublic-school route; don't mix them up. Membership Report (route a, voluntary unless seeking services) is available October 15, due October 31.
+- **Indiana** (`skills/indiana-compliance/`) — daily attendance records are the mandate; high-schoolers leaving public school need a signed state withdrawal form or the BMV treats them as dropouts; IC 20-33-2-21(b) adds a 15-school-day withdrawal-report duty.
+- **Texas** (`skills/texas-compliance/`) — the *Leeper* subjects are reading, spelling, grammar, math, and good citizenship (not writing); TEA regulates nothing, TEC 1.010 bars state regulation of home-school programs, and UIL access is the default (TEC 33.0832).
+- **California** (`skills/california-compliance/`) — file the annual Private School Affidavit with the state; the district gets nothing. SB 848/SB 1083 private-school safety duties are adjacent law; [S] their scope for own-children PSA families is secondary-only and hedged in the module.
+- **Florida** (`skills/florida-compliance/`) — three separate legal paths (home education, umbrella private school, PEP scholarship) that guides constantly conflate; keep them fenced. The evaluation anniversary is FLDOE guidance, not statute.
+- **New York** (`skills/new-york-compliance/`) — the district reviews for compliance but never *approves*; start the superintendent's "substantial equivalence" letter early if SUNY/CUNY is on the horizon; Chapter 606 online-diploma eligibility runs through HESC guidance while its implementing regulations remain pending — no December 31, 2026 regulation date may be claimed.
 - **Missouri** (`skills/missouri-compliance/`) — the 2024–2025 rewrite moved everything to RSMo 167.012 and repealed the old declaration process; nearly all guides are stale.
-- **Illinois** (`skills/illinois-compliance/`) — the lightest touch of all nine; HB 2827 ("the Homeschool Act") is *not* law but could revive in 2026 — watch this space.
+- **Illinois** (`skills/illinois-compliance/`) — the lightest touch of all nine; ISBE no longer collects homeschool forms (voluntary ROE/CPS forms only), and HB 2827 ("the Homeschool Act") is *not* law — last action April 11, 2025, lapsing January 2027 unless revived.
 
 ## Keeping modules current
 

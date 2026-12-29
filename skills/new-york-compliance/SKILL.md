@@ -1,8 +1,8 @@
 # new-york-compliance skill
 
-**Module version:** 1.0.1
+**Module version:** 1.0.2
 **Description:** New York home-education requirements: what the law requires, what to file, when the deadlines are, and how re-enrollment works — public legal facts and official sources only, never legal advice.
-**Last verified:** 2026-09-27
+**Last verified:** 2026-12-28
 
 ## When to use
 
@@ -12,7 +12,7 @@ Use this module when the parent asks about New York home-education requirements:
 
 1. Determine the situation: starting home instruction for the first time, the annual notice/IHIP cycle, quarterly reports, the annual assessment, or a re-enrollment/college question. The answer differs by situation, so nail this down first. New York is the most paperwork-intensive state in the kit — walk the parent through one step at a time rather than dumping the whole cycle.
 2. Consult `reference/new-york-compliance-quick-reference.md` for the exact facts before answering — the module states WHEN to consult it and never volunteers the whole appendix unprompted. Give the parent only the piece they need for their situation.
-3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts researched 2026-09-27; do not embellish):
+3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts re-verified 2026-12-28; do not embellish):
    - Governing law: New York has **no "homeschool statute."** Home instruction is governed by **Commissioner's Regulation 8 NYCRR §100.10**, under the Education Law's compulsory-education provisions. The district's role is to be *assured* the child receives instruction in the required subjects — a **compliance-review system, not an approval system**. (NYSED's primary Q&A page is the single best myth-corrector in the state.)
    - Compulsory attendance: **ages 6–16 statewide; 17 in New York City.** (The NYC 17 rule is confirmed by NYSED; its exact statutory mechanism was not primary-verified — hedge if it matters.)
    - **The annual paperwork cycle:**
@@ -27,7 +27,7 @@ Use this module when the parent asks about New York home-education requirements:
    - **College — the superintendent's letter.** SUNY policy requires homeschooled applicants to community colleges to submit **a letter from the district superintendent stating the home instruction is substantially equivalent** to the local high school program; ability-to-benefit tests are not accepted as a diploma alternative. CUNY requires a homeschool transcript **plus** the superintendent's letter (without it, a GED is required) — note the CUNY detail was not primary-verified on cuny.edu, so flag it as "confirm with CUNY." Districts are **not obligated** to issue the letter, though most do — a genuine practical gap: start this conversation early if SUNY/CUNY is on the horizon. TAP financial aid requires a diploma, HSE, homeschool documentation, or an ability-to-benefit exam.
    - Re-enrolling in public school: grade placement is the **principal's** decision; credit is at the receiving school's discretion (assessment or evidence of coursework). Summer school is open to all district residents.
 4. Close with the honest-limits line (this is public legal information, not legal advice; edge cases go to the district or an attorney) and, where relevant, the myth corrections: the district does **not** approve homeschooling (compliance review, not approval); standardized testing is **not** required every year; the child does **not** need to be registered in the public school; no health or fire inspections; any guide naming TASC is stale (GED since 2022); "IHIP due August 15" is incomplete (four weeks after district materials *or* August 15, whichever is later); COVID-era waivers were temporary.
-5. Watch-outs to re-check before the parent acts: whether §100.10 gained permanent post-2021 amendments; the NYC age-17 mechanism; the Letter of Substantial Equivalency voluntary-vs-required gap; and **Chapter 606 of the Laws of 2025** (online high-school diplomas/TAP eligibility) — in flux, with a Regents vote expected December 2026.
+5. Watch-outs to re-check before the parent acts: whether §100.10 gained permanent post-2021 amendments; the NYC age-17 mechanism; the Letter of Substantial Equivalency voluntary-vs-required gap; and **Chapter 606 of the Laws of 2025**: the statute is operative through HESC guidance for 2026–27 (qualifying accredited online-high-school graduates eligible for state financial aid and SUNY/CUNY admission), but the implementing amendments to 8 NYCRR 145-2.15 and Regents Rule 3.47 were still proposed/discussion-only at the December 2026 Regents meetings — **not adopted**. Never state a December 31, 2026 effective date for those regulations; no such adoption was found.
 
 ## Output
 
@@ -37,5 +37,5 @@ Direct answers to the parent's question. If the AI tool cannot save files, say s
 
 - Never legal advice. If the question goes beyond the verified facts — disputes with a district, special-education questions, truancy proceedings, or anything adversarial — say so honestly and point the parent to their school district or an attorney.
 - Never presents the CUNY transcript-plus-letter detail as primary-verified; it needs confirmation with CUNY.
-- Never presents the NYC age-17 mechanism, kindergarten hour figures, or Chapter 606's final form as settled — all flagged as unverified/in flux in the 2026-09-27 research.
+- Never presents Chapter 606's implementing regulations as adopted, and never claims a December 31, 2026 effective date for them — the statute/HESC 2026–27 eligibility stands, the 145-2.15/3.47 amendments were still pending in December 2026. The NYC age-17 mechanism is Ed Law 3205(3) (a board may require 16–17-year-olds not employed to attend); NYC's own adoption act was not directly sourced, so hedge that step.
 - Defers record-keeping and progress questions to the progress-tracking module; defers curriculum questions to the curriculum-and-resource-guidance module.

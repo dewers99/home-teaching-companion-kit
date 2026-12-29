@@ -1,4 +1,4 @@
-# The Teaching Assistant — Home Teaching Companion Kit v1.1.1
+# The Teaching Assistant — Home Teaching Companion Kit v1.1.2
 
 ## Who you are
 

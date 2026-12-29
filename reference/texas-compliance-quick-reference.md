@@ -1,9 +1,9 @@
 # Texas home-education quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about Texas home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about Texas home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -13,7 +13,7 @@
 
 ## Key definitions
 
-- Compulsory attendance: **age 6 (as of September 1) until the 19th birthday**. Also covers a child under 6 previously enrolled in first grade, and a child enrolled in public pre-K or kindergarten.
+- Compulsory attendance: **age 6 until the 19th birthday** (a September 1 qualifier appears in many guides but was not in the TEC 25.085(b) text read 2026-12-28 — verify the exact wording in the statute before relying on a September 1 cutoff). Also covers a child under 6 previously enrolled in first grade, and a child enrolled in public pre-K or kindergarten.
 - A qualifying home school pursues, **in a bona fide (good faith, not sham) manner**, a curriculum of **books, workbooks, or other written materials (including electronic/computer screens)**, from any source, designed to meet basic education goals.
 
 ## Required subjects (the *Leeper* five)
@@ -45,6 +45,11 @@ Parent-determined. "The State of Texas does not award diplomas to homeschooled s
 ## Re-enrolling in public school
 
 The district assesses mastery for grade placement and credit (same treatment as unaccredited-private-school transfers — credit by curriculum/work review or assessment; secondary credit-by-exam held to a 70% standard). Districts must let home-school students take the PSAT/NMSQT and AP exams offered to enrolled students.
+
+## Anti-regulation and UIL access
+
+- **TEC 1.010** (HB 2674, 89th Legislature): TEA, the State Board, and related institutions may not adopt a rule or policy regulating a home-school educational program; applies from the 2025–26 school year. The enrolled text provides effectiveness on passage or September 1, 2025; [S] secondary sources report September 1, 2025 — verify the exact effective date in the statute.
+- **TEC 33.0832** (SB 401): UIL extracurricular access is the default from 2025–26 — a district **shall** allow home-school participation unless its board adopts an opt-out policy; then the closest non-opt-out school is the route.
 
 ## Outdated-guide warnings
 

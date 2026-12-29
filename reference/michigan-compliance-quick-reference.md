@@ -1,9 +1,9 @@
 # Michigan home-education quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about Michigan home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about Michigan home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -26,7 +26,7 @@
 ## Notification procedure
 
 - **Route (f): none.** No notice to the district, MDE, or anyone else is required. (A courtesy call or note to the local school is recommended to avoid truancy-officer involvement.)
-- **Route (a):** the Nonpublic School Membership Report (Form SM-4325) to MDE is requested annually — **voluntary unless** the family seeks special-education or auxiliary services from the public school/ISD. (Current due date: re-check; older MDE materials say October 31.)
+- **Route (a):** the Nonpublic School Membership Report (Form SM-4325) to MDE is requested annually — **voluntary unless** the family seeks special-education or auxiliary services from the public school/ISD. The report is available in NexSys **October 15** and due **October 31** each year (MDE manual 2026–27).
 
 ## Testing
 
@@ -55,7 +55,7 @@ No statute governs it. Credits and placement are "solely determined by the recei
 - "Bachelor's degree / teaching certificate required" — false under route (f).
 - "Annual standardized tests required" — false.
 - "Must register as a nonpublic school every year" — misleading; voluntary except for service-seekers.
-- 2023–24 registration bills failed; re-check for new filings before acting.
+- [S] Bills watch (secondary only, none enacted as of December 2026): HB 5977/HB 5978 driver education, HB 5979 / SB 589 extracurricular access, SB 285 mandatory kindergarten, mandatory-registry proposals. None is law; re-check before acting.
 
 ## Recommended records (not legally required)
 

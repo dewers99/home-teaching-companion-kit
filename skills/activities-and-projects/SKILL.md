@@ -1,6 +1,6 @@
 # activities-and-projects skill
 
-**Version:** 1.1.1
+**Version:** 1.1.2
 **Description:** Hands-on activity and project ideas — to enrich a lesson, to fill an afternoon, or to follow a child's interest down a rabbit hole.
 
 ## When to use

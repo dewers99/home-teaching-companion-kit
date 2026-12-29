@@ -1,8 +1,8 @@
 # california-compliance skill
 
-**Module version:** 1.0.1
+**Module version:** 1.0.2
 **Description:** California home-education requirements: what the law requires, what to file, when the deadlines are, and how re-enrollment works — public legal facts and official sources only, never legal advice.
-**Last verified:** 2026-09-27
+**Last verified:** 2026-12-28
 
 ## When to use
 
@@ -12,7 +12,7 @@ Use this module when the parent asks about California home-education requirement
 
 1. Determine the situation: starting home education for the first time, filing the annual affidavit, or a re-enrollment question. The answer differs by situation, so nail this down first.
 2. Consult `reference/california-compliance-quick-reference.md` for the exact facts before answering — the module states WHEN to consult it and never volunteers the whole appendix unprompted. Give the parent only the piece they need for their situation.
-3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts researched 2026-09-27; do not embellish):
+3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts re-verified 2026-12-28; do not embellish):
    - Governing law: California has **no "homeschool statute."** Homeschooling is lawful as private schooling — the Court of Appeal held in 2008 that "California statutes permit home schooling as a species of private school education" (*In re Rachel L.*, 168 Cal.App.4th 1146). The dominant route is a **home-based private school via the Private School Affidavit (PSA)** under **EC §§ 33190, 33191, 48222**. (Two other routes exist: a private school satellite program under the same sections, and the credentialed-tutor option under EC 48224. Public charters and public independent study are public-school enrollment, not private homeschooling.)
    - Compulsory attendance ages: **6–18**.
    - **The Private School Affidavit is the one filing that matters.** File it with the Superintendent of Public Instruction (CDE), under penalty of perjury, by the school's owner/head. Statutory window: **"between the first and 15th day of October of each year."** In practice the CDE online system runs **August 1–June 30**, and early filing is valid without October re-filing. Key points: parents are **not** required to report to their school district (districts verify by confirming affidavit filing only when they inquire about a non-enrolled child); filing is **not** state approval or endorsement; a paper "statement in lieu of the affidavit" is permitted.
@@ -23,7 +23,7 @@ Use this module when the parent asks about California home-education requirement
    - Graduation and diplomas: **no law or regulation establishes graduation or diploma requirements for California private schools** — the parent creates the diploma and transcripts. CDE cautions a home-school diploma "may not be generally recognized"; GED/California Proficiency Program are alternatives. Note: pupils in home-based private schools are **exempt from school immunization requirements** (H&S Code 120335(f)).
    - Re-enrolling in public school: public school districts set their own placement policies and **may refuse to recognize credits** the parent conferred; the former school must transfer the pupil's permanent record on request.
 4. Close with the honest-limits line (this is public legal information, not legal advice; edge cases go to the district or an attorney) and, where relevant, the myth corrections: the February 2008 *Jonathan L.* opinion suggesting credential requirements was depublished and replaced by the August 2008 published opinion — guides citing credential requirements rely on the dead opinion; AB 2756 (2018), with its fire-marshal inspections and new affidavit data, died in committee and is not law; "October 1–15 only" is outdated in practice (CDE accepts August–June); and the U.S. Dept. of Ed.'s state-regulation page (~2016) is stale.
-5. Watch-outs to re-check before the parent acts: how binding the 51210/51220 subject lists are on private schools; the legal effect of a late PSA filing; and district verification practice in the parent's area — all flagged as unverified/ambiguous in the 2026-09-27 research.
+5. Watch-outs to re-check before the parent acts: how binding the 51210/51220 subject lists are on private schools; the legal effect of a late PSA filing; district verification practice in the parent's area; and the new private-school safety laws — **SB 848** (Ch. 460, Stats. 2025; safe-environment/professional-boundaries and mandated-reporter duties for private schools from July 1, 2026) and **SB 1083** (Ch. 676, Stats. 2026; expanding the statewide misconduct-data system). Neither changes the EC 33190/48222 PSA filing itself. [S] Secondary sources say the major SB 848 duties apply to private schools/PSPs and do **not** apply to parents teaching only their own children under a PSA — that scope reading is **[S] secondary only**, not confirmed from the full statutory text, so present it hedged and point the parent to the official text.
 
 ## Output
 

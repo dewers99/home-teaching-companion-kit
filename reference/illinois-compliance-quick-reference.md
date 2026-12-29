@@ -1,9 +1,9 @@
 # Illinois home-education quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about Illinois home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about Illinois home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -18,12 +18,12 @@
 
 ## Required subjects
 
-Instruction must be provided **in the English language** in: **Language Arts; Mathematics; Biological and Physical Science; Social Science (Social Studies); Fine Arts; and Physical Development and Health** — and the education must be **at least equivalent** to what public schools offer. (The statutory branches list is commonly cited as 105 ILCS 5/27-1, but that citation could not be primary-verified on 2026-09-27; the subject list itself is confirmed via ISBE.)
+Instruction must be provided **in the English language** in: **Language Arts; Mathematics; Biological and Physical Science; Social Science (Social Studies); Fine Arts; and Physical Development and Health** — and the education must be **at least equivalent** to what public schools offer. (The statutory branches list is **105 ILCS 5/27-1**, primary-verified 2026-12-28; ISBE confirms the same list.)
 
 ## Notification procedure
 
-- **None required.** ISBE verbatim: "The state of Illinois does not require parents to register before they begin home schooling." ISBE offers a **voluntary** registration form — "There are no other forms, documents, or procedures required by the state of Illinois." Guides describing the voluntary form as mandatory are misleading.
-- **Leaving public school:** no formal withdrawal procedure is mandated, but ISBE **highly recommends** notifying the school with a dated letter (keep copies), enclosing the voluntary registration form, and sending the same to the Regional Office of Education. Skipping this risks the school marking the child absent and referring the case to a truancy officer.
+- **None required.** ISBE verbatim: "The state of Illinois does not require parents to register before they begin home schooling." ISBE **no longer collects homeschool forms**; a Regional Office of Education or Chicago Public Schools may offer a **voluntary** form — local and optional, not a state filing. Guides describing the voluntary form as mandatory are misleading.
+- **Leaving public school:** no formal withdrawal procedure is mandated, but ISBE **highly recommends** notifying the school with a dated letter (keep copies), and sending the same to the Regional Office of Education (using its voluntary form only if that office offers one). Skipping this risks the school marking the child absent and referring the case to a truancy officer.
 
 ## Testing
 
@@ -39,7 +39,7 @@ None.
 
 ## Graduation & diplomas; college
 
-- **Parent-determined** — no state diploma mechanism for homeschoolers (the working rule, resting on the statutory framework rather than a primary ISBE statement).
+- **Parent-determined** — ISBE states graduation and grade progression are parent decisions; no state diploma mechanism for homeschoolers.
 - University of Illinois: "Does Illinois admit homeschooled graduates? **Yes, we encourage you to apply.**" Roughly 60–70 homeschooled students admitted each year, reviewed individually; **no GED required for domestic applicants** (international homeschooled applicants must submit one).
 
 ## Re-enrolling in public school
@@ -52,14 +52,14 @@ The school determines grade placement — it may test the student or ask for pro
 - "Testing is required / scores must be submitted" — false.
 - "The district must approve your curriculum" — false; ISBE: parents are "free to decide the manner, time and materials."
 - "Compulsory age is 7–16" — outdated; 6 to 17 since 2014–15.
-- **"HB 2827 (the Homeschool Act) is law"** — false. It is **not law** but also not fully dead: it passed a House committee in March 2025, was parked in the Rules Committee in April 2025, and the 104th General Assembly runs through 2026, so it could theoretically revive. It would have required an annual Homeschool Declaration to the regional office, a high-school-diploma minimum for the homeschool administrator, and portfolio production on a truant officer's request. **Re-check before the kit publishes** — present as "watch this space," never as current law.
+- **"HB 2827 (the Homeschool Act) is law"** — false. It is **not law**: official last action **April 11, 2025** (Rule 19(a) / re-referred to Rules), no 2026 action found, and it lapses when the 104th General Assembly ends in **January 2027** unless revived before that. It would have required an annual Homeschool Declaration to the regional office, a high-school-diploma minimum for the homeschool administrator, and portfolio production on a truant officer's request. Present as "watch this space," never as current law.
 
 ## Recommended records (not legally required, but they're the parent's proof)
 
 - Attendance log
 - Portfolio of work samples across subjects
-- Copies of the public-school withdrawal letter and voluntary registration form
+- Copies of the public-school withdrawal letter and any voluntary ROE/CPS form used
 
 ## Honest limits
 
-This appendix states public legal facts with pointers to official sources. It is **not legal advice**. Re-verify 26-1's current text before publication (a 2025 amendment's content was not checked). For edge cases or disputes, the user should check with their school district or an attorney.
+This appendix states public legal facts with pointers to official sources. It is **not legal advice**. Section 26-1 was re-read 2026-12-28 with no 2026 amendment to its operative text. For edge cases or disputes, the user should check with their school district or an attorney.

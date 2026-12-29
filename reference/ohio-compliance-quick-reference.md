@@ -1,9 +1,9 @@
 # Ohio home-education quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about Ohio home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about Ohio home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -68,7 +68,11 @@ These help with re-enrollment, College Credit Plus applications, and personal or
 
 ## Graduation & diplomas
 
-Ohio law sets no graduation requirements for home education: no mandated courses, credits, tests, or state-issued diploma. The parent determines when the student has completed their education and issues the diploma. Keep the transcript and course descriptions — colleges, employers, and the military ask for those, not a state credential. See `reference/9-12-subjects.md` for transcript guidance.
+Ohio law sets no mandated courses, credits, or tests for home education, and issues no state diploma. Under **ORC 3313.6110** (HB 455, effective October 9, 2026), a parent or guardian may grant a diploma after the student's final year and applicable curriculum; it is proof of completion and employment proof regardless of state assessments, and the parent may assign biliteracy, OhioMeansJobs, and state seals. Keep the transcript and course descriptions — colleges, employers, and the military ask for those. See `reference/9-12-subjects.md` for transcript guidance.
+
+## Career-technical access
+
+Under **ORC 3313.90** (SB 19, effective September 23, 2026), home-educated students in grades 7–12 may attend part-time career-technical programs at an approved public provider, with no extra charge beyond what resident students pay, subject to admissions.
 
 ## Honest limits
 

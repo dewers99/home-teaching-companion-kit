@@ -2,7 +2,14 @@
 
 ## Unreleased
 
-(nothing yet)
+## [1.1.2] — 2026-12-28
+
+- **Compliance re-verification.** All nine state modules and quick references re-verified 2026-12-28 (module version 1.0.2 each) and the compliance-core tables updated in the same pass: Illinois ISBE no longer collects homeschool forms and HB 2827 lapses January 2027 unless revived; Florida evaluation anniversary stated as FLDOE guidance, not statute, with Bright Futures CLT thresholds and service-hour routes by award; Ohio ORC 3313.6110 parent-granted diploma proof and ORC 3313.90 career-technical access added as current law; New York Chapter 606 stated through HESC guidance with implementing regulations still pending (no December 31, 2026 claim); California SB 848/SB 1083 added with [S] secondary-only scope hedge in the text; Texas TEC 1.010 anti-regulation and TEC 33.0832 UIL default access added, September 1 wording flagged for statute verification; Indiana HB 1266 retired (did not touch IC 20-33-2), notice method softened to the law's silence, IC 20-33-2-21(b) 15-school-day withdrawal-report duty added; Michigan Membership Report October 15 / October 31 stated plainly with an [S] bills watch; Missouri date refreshed, law stable. Hedges stay labeled in the shipped text; no invented dates.
+
+- **README cross-links sibling kits.** A "More companion kits" section
+  links the other three DRAYE Solutions companion kits (discoverability,
+  w-2976).
+
 
 ## [1.1.1] — 2026-12-14
 

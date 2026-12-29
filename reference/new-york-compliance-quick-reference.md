@@ -1,9 +1,9 @@
 # New York home-instruction quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about New York home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about New York home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -61,4 +61,4 @@ Grade placement is the **principal's** decision; credit is at the receiving scho
 
 ## Honest limits
 
-This appendix states public legal facts with pointers to official sources. It is **not legal advice**. Re-check before acting: any permanent post-2021 §100.10 amendments; the NYC age-17 mechanism; the Letter of Substantial Equivalency gap; and **Chapter 606 of the Laws of 2025** (online diplomas/TAP eligibility), in flux with a Regents vote expected December 2026. For edge cases or disputes, the user should check with their school district or an attorney.
+This appendix states public legal facts with pointers to official sources. It is **not legal advice**. Re-check before acting: any permanent post-2021 §100.10 amendments; the NYC age-17 mechanism; the Letter of Substantial Equivalency gap; and **Chapter 606 of the Laws of 2025**: operative through HESC guidance for 2026–27, while the implementing 8 NYCRR 145-2.15 / Regents Rule 3.47 amendments remained proposed/discussion-only in December 2026 — not adopted, and no December 31, 2026 regulation effective date may be claimed. For edge cases or disputes, the user should check with their school district or an attorney.

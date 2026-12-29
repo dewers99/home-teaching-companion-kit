@@ -1,6 +1,6 @@
 # curriculum-and-resource-guidance skill
 
-**Version:** 1.1.1
+**Version:** 1.1.2
 **Description:** Helps the parent choose curriculum and resources that fit their family's approach; the kit bundles no curriculum and endorses none.
 
 ## When to use

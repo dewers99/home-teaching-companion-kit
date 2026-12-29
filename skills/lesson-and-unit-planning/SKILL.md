@@ -1,6 +1,6 @@
 # lesson-and-unit-planning skill
 
-**Version:** 1.1.1
+**Version:** 1.1.2
 **Description:** Builds plans for the parent to run — a single day's lessons, a week's schedule, or a multi-week unit — and adjusts them when life intervenes.
 
 ## When to use

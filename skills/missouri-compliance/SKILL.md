@@ -1,8 +1,8 @@
 # missouri-compliance skill
 
-**Module version:** 1.0.1
+**Module version:** 1.0.2
 **Description:** Missouri home-education requirements: what the law requires, what to file, when the deadlines are, and how re-enrollment works — public legal facts and official sources only, never legal advice.
-**Last verified:** 2026-09-27
+**Last verified:** 2026-12-28
 
 ## When to use
 
@@ -12,7 +12,7 @@ Use this module when the parent asks about Missouri home-education requirements:
 
 1. Determine the situation: starting home education for the first time, questions about hours and records, ESA/MOScholars participation, or a re-enrollment question. The answer differs by situation, so nail this down first. Also determine whether the family uses ESA/MOScholars funds — those families fall under the **FPE school** category (RSMo 167.013), not the home-school definition in this module.
 2. Consult `reference/missouri-compliance-quick-reference.md` for the exact facts before answering — the module states WHEN to consult it and never volunteers the whole appendix unprompted. Give the parent only the piece they need for their situation.
-3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts researched 2026-09-27; do not embellish):
+3. Give the specific answer: what to file, when, where, and what to keep. The core facts to convey (facts re-verified 2026-12-28; do not embellish):
    - Governing law: **RSMo 167.012** — "Home school defined — regular instruction, requirements — daily log" (created by 2024 legislation, effective August 28, 2024; amended by 2025 S.B. 63, effective August 28, 2025). Compulsory attendance is **RSMo 167.031**. **Nearly all third-party guides still describe the pre-2024 structure** — if a guide cites "167.031(2)" for home-school rules, the voluntary declaration of enrollment, or 167.071, it is stale; the law moved, was rewritten, or was repealed.
    - Compulsory attendance: **ages 7 to 17** (or until 16 credits toward graduation are completed — a "completed credit" is 100+ hours of instruction in a course).
    - **No notification or registration of any kind.** The old voluntary declaration of enrollment (1986–2025) was **repealed** by 2025 S.B. 63. DESE: "There is no registration required with the state. There is no program for the inspection, approval, or accreditation of home schools in Missouri." (The only surviving 167.042 function is a written request to be dropped from public-school rolls when withdrawing — a withdrawal request, not a homeschool registration.)

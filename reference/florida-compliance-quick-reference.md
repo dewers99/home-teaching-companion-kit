@@ -1,9 +1,9 @@
 # Florida home-education quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about Florida home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about Florida home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -36,7 +36,7 @@ The parent chooses one of five options and files a copy **annually** with the su
 5. Any other valid measurement tool mutually agreed with the superintendent.
 
 - The evaluation must document progress "at a level commensurate with her or his ability."
-- The statute says only "annually" — the widely followed reading is the **anniversary of the notice-of-intent filing**, but that is district/association practice, not statutory text. Confirm with the district.
+- The statute says only "annually." FLDOE's Parent FAQ (revised December 2026) gives the anniversary as **one year from the Letter of Intent date** — official **guidance, not statutory text**. Confirm with the district.
 - **Probation:** if the evaluation doesn't show commensurate progress, the superintendent notifies the parent in writing; the parent has **1 year** of remedial instruction; continuation in the program is contingent on progress at year's end.
 
 ## Records (required — portfolio)
@@ -50,7 +50,7 @@ None. "The parent is not required to hold a valid regular Florida teaching certi
 ## Graduation & diplomas; Bright Futures
 
 - No state diploma is issued; the parent determines completion and the family issues its own diploma.
-- **Bright Futures: home-ed students are expressly eligible** (F.S. 1002.41(5); 1009.531 exempts them from the standard-diploma requirement). Per the August 2026 handbook (for 2026–27 graduates): registered with the district during the **current AND prior academic year**; **no transcript required**; test-score and service-hour requirements the **same as traditional students** (the old higher home-ed thresholds were eliminated in 2016); **100 hours** of volunteer service or paid work documented to the district home-education office. Thresholds rise by graduation year — never quote a threshold as permanent; check the current handbook.
+- **Bright Futures: home-ed students are expressly eligible** (F.S. 1002.41(5); 1009.531 exempts them from the standard-diploma requirement). Per the August 2026 handbook (for 2026–27 graduates): registered with the district during the **current AND prior academic year**; **no transcript required**; test-score and service-hour requirements the **same as traditional students** (the old higher home-ed thresholds were eliminated in 2016); Service hours documented to the district home-education office: **Florida Academic Scholars 100 volunteer / 100 paid / 100 combined; Florida Medallion Scholars 75 volunteer / 100 paid / 100 combined**. Test thresholds by graduation class in the 2026–27 handbook — class of 2027: Academic ACT 29 / CLT 95 / SAT 1330, Medallion ACT 24 / CLT 82 / SAT 1190; class of 2028: Academic ACT 29 / CLT 96 / SAT 1350, Medallion ACT 25 / CLT 83 / SAT 1200. Thresholds rise by graduation year — never quote a threshold as permanent; check the current handbook.
 - College admission: eligible for Florida College System institutions (1007.263) and state universities under Board of Governors policies.
 
 ## Re-enrolling in public school
@@ -67,4 +67,4 @@ State Board Rule **6A-1.09941**: credits accepted at face value where a transcri
 
 ## Honest limits
 
-This appendix states public legal facts with pointers to official sources. It is **not legal advice**. The anniversary-date evaluation convention is practice, not statute; check whether any 2025–2026 legislation amended 1002.41 before acting. For edge cases or disputes, the user should check with their school district or an attorney.
+This appendix states public legal facts with pointers to official sources. It is **not legal advice**. The anniversary-date evaluation reading is FLDOE guidance, not statute; F.S. 1002.41 shows no 2025/2026 amendment (history ends ch. 2018-134, checked 2026-12-28). For edge cases or disputes, the user should check with their school district or an attorney.

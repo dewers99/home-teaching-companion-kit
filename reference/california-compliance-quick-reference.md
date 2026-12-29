@@ -1,9 +1,9 @@
 # California home-education quick reference
 
-**Version:** 1.0.1
-**Last verified:** 2026-09-27
+**Version:** 1.0.2
+**Last verified:** 2026-12-28
 
-*This appendix holds the verified legal facts the companion consults when the user asks about California home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts verified 2026-09-27. This is public legal information, not legal advice.*
+*This appendix holds the verified legal facts the companion consults when the user asks about California home-education requirements. It is consulted on request — never volunteered in full unprompted. Facts re-verified 2026-12-28. This is public legal information, not legal advice.*
 
 ## Governing law
 
@@ -64,4 +64,4 @@ Public school districts set their own placement policies and **may refuse to rec
 
 ## Honest limits
 
-This appendix states public legal facts with pointers to official sources. It is **not legal advice**. How binding the 51210/51220 subject lists are on private schools, the legal effect of a late PSA filing, and district verification practice were all flagged as unverified/ambiguous in the 2026-09-27 research — check the official source. For edge cases or disputes, the user should check with their school district or an attorney.
+This appendix states public legal facts with pointers to official sources. It is **not legal advice**. How binding the 51210/51220 subject lists are on private schools, the legal effect of a late PSA filing, and district verification practice were flagged as unverified/ambiguous. New adjacent law: **SB 848** (Ch. 460, Stats. 2025) adds private-school safe-environment/professional-boundaries and mandated-reporter duties from July 1, 2026, and **SB 1083** (Ch. 676, Stats. 2026) expands the statewide misconduct-data system; neither changes EC 33190/48222 PSA filing. [S] Secondary sources say parents teaching only their own children under a PSA are outside the major SB 848 duties — **[S] secondary only**, not confirmed from full statutory text; check the official source before relying on it. For edge cases or disputes, the user should check with their school district or an attorney.
